@@ -42,6 +42,10 @@ Our vision is to create a secure, decentralized platform that enables institutio
 
 
 ---
+Contributers :-
 
+Rohith
+Likhith Sai-https://github.com/soulreaper2189/
+Hemanth Babu
 
 
