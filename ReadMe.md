@@ -20,6 +20,7 @@ Our vision is to create a secure, decentralized platform that enables institutio
 - **User-Friendly Interface**: Intuitive front-end (optional) to help users verify certificates easily.
 - **Secure and Tamper-Proof**: Once a certificate is registered on the blockchain, it cannot be altered or removed.
 - **Audit Trail**: Maintain a historical record of issued certificates for institutional audits.
+- **Unique Identifiers**: Used the pinata to uniquely hash the certificate.
 
 ---
 
@@ -42,6 +43,10 @@ Our vision is to create a secure, decentralized platform that enables institutio
 
 
 ---
+## Contributers :-
 
+    Rohith
+    Likhith Sai-https://github.com/soulreaper2189/
+    Hemanth Babu
 
 
